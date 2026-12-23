@@ -1,0 +1,109 @@
+/* 下载面板样式 */
+.dl-panel {
+  position: fixed;
+  right: 22px;
+  bottom: 104px;
+  width: 340px;
+  z-index: 70;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+  padding: 12px 14px 10px;
+  animation: drawerIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dl-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.dl-bar {
+  height: 5px;
+  border-radius: 99px;
+  background: var(--line-strong);
+  overflow: hidden;
+}
+.dl-bar i {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--blue-400), var(--blue-600));
+  transition: width 0.3s ease;
+}
+.dl-meta {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin: 6px 0 8px;
+}
+.dl-list {
+  max-height: 168px;
+  overflow-y: auto;
+  display: grid;
+  gap: 3px;
+}
+.dl-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--ink-2);
+  padding: 3px 2px;
+}
+.dl-item .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--line-strong);
+  flex: 0 0 auto;
+}
+.dl-item.downloading .dot { background: var(--blue-500); animation: dlPulse 1s infinite; }
+.dl-item.done .dot { background: #2fb457; }
+.dl-item.failed .dot { background: #e5484d; }
+.dl-item .nm {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dl-item .st { color: var(--muted); font-size: 10.5px; flex: 0 0 auto; }
+.dl-item.failed .st { color: #e5484d; }
+@keyframes dlPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+.dl-acts {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.dl-acts .btn { height: 30px; padding: 0 12px; font-size: 12px; }
+
+
+/* 下载记录列表 */
+.dlr-list { max-height: 420px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.dlr-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 11px; border-radius: 11px;
+  background: var(--card-soft); border: 1px solid var(--line);
+}
+.dlr-main { flex: 1; min-width: 0; }
+.dlr-title { font-size: 13px; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dlr-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+.dlr-path {
+  font-size: 10.5px; color: var(--muted); margin-top: 2px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; direction: rtl; text-align: left;
+}
+.dlr-state { font-size: 11px; padding: 2px 7px; border-radius: 7px; white-space: nowrap; }
+.dlr-state.ok { color: #2f7d4f; background: rgba(60, 160, 100, .12); }
+.dlr-state.miss { color: #b4523a; background: rgba(200, 90, 60, .12); }
+.dlr-del { flex: 0 0 auto; color: var(--muted); }
+
+/* 长按选段模式 */
+.song-row.selecting { user-select: text; -webkit-user-select: text; cursor: text; }
+.song-row.selecting * { user-select: text; -webkit-user-select: text; }
+body.lp-selecting { cursor: text; }
+body.lp-selecting .song-row:not(.selecting) { user-select: none; }

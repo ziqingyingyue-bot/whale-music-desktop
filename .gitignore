@@ -1,0 +1,40 @@
+﻿# ---- 依赖 ----
+node_modules/
+app/node_modules/
+
+# ---- Electron 运行时（约 258MB 二进制）----
+app/runtime/
+
+# ---- 构建产物 ----
+app/build/
+dist/
+dist-lite/
+
+# ---- 本地数据 / 用户配置 ----
+app/data/
+*.log
+
+# ---- 开发过程截图（README 引用的 docs/screenshots 保留）----
+shots/
+app/shots/
+tools/shots/
+
+# ---- Python 缓存 ----
+__pycache__/
+*.pyc
+
+# ---- 第三方洛雪音源脚本（非本项目代码，不随仓库分发）----
+app/sources/
+
+# ---- 密钥 / 凭据 ----
+*.pem
+*.key
+.env
+.env.*
+
+# ---- 原始 Android 安装包（第三方版权，23MB）----
+*.apk
+
+# ---- 私钥（不随仓库提供）----
+app/invite-key.js
+

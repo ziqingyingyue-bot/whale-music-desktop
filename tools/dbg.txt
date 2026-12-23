@@ -1,0 +1,16 @@
+﻿python : chunk 3972 0x102 16 176
+所在位置 行:14 字符: 1
++ python $f "$w\extracted\AndroidManifest.xml" -d 2>&1 | Out-File -Enco ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (chunk 3972 0x102 16 176:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   elem hdr (176, 2, 65535, 65535, 65535, 65535, 64, 0, 20) nstr 0
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\whale-music-port\tools\axml_shift.py", line 93, in <module>
+    dump(sys.argv[1], debug="-d" in sys.argv)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\whale-music-port\tools\axml_shift.py", line 61, in dump
+    lines = ["%s<%s" % ("  " * depth, strings[idx])]
+                                      ~~~~~~~^^^^^
+IndexError: list index out of range

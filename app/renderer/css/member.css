@@ -1,0 +1,328 @@
+﻿/* 会员相关样式：我的页面条幅 + 会员弹层 */
+
+/* --- 我的页面会员条 --- */
+.member-strip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: -8px 0 22px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, var(--blue-050), var(--card-soft));
+  border: 1px solid var(--line);
+}
+.member-tag {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 99px;
+  letter-spacing: 0.5px;
+  flex: 0 0 auto;
+}
+.member-tag.pro {
+  color: #fff;
+  background: linear-gradient(135deg, #f0b73a, #e08a1e);
+  box-shadow: 0 4px 12px rgba(224, 138, 30, 0.35);
+}
+.member-tag.trial {
+  color: #8a5a00;
+  background: rgba(240, 183, 58, 0.18);
+  border: 1px solid rgba(224, 138, 30, 0.4);
+}
+.member-tag.free {
+  color: var(--muted);
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+}
+.member-sub {
+  flex: 1;
+  min-width: 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.member-strip .btn {
+  flex: 0 0 auto;
+  height: 32px;
+  padding: 0 14px;
+  font-size: 12.5px;
+}
+
+/* --- 会员弹层 --- */
+.member-hero {
+  text-align: center;
+  padding: 2px 0 8px;
+}
+.member-hero .crown {
+  width: 38px;
+  height: 38px;
+  margin: 0 auto 6px;
+  color: #e0a92e;
+}
+.member-hero .crown svg {
+  width: 38px;
+  height: 38px;
+}
+.member-hero h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+.member-hero p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.perk-list {
+  margin: 6px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+.perk-list li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 4px;
+  border-bottom: 1px dashed var(--line);
+  font-size: 13px;
+  color: var(--ink-2);
+  list-style: none;
+}
+.perk-list li:last-child {
+  border-bottom: none;
+}
+.perk-list svg.tick {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  color: #2fb457;
+}
+.perk-list svg.lock {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  color: var(--muted);
+}
+.perk-list .free-only {
+  color: var(--muted);
+}
+
+/* --- 激活码 --- */
+.act-box {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.act-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+.act-row .input {
+  flex: 1;
+  font-size: 12.5px;
+  letter-spacing: 0.2px;
+}
+.act-tip {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-top: 8px;
+}
+.act-ok {
+  color: #2fb457;
+}
+.act-err {
+  color: #e5484d;
+}
+
+/* --- 购买信息 --- */
+.buy-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--card-soft);
+  border: 1px solid var(--line);
+}
+.buy-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 8px;
+}
+.buy-row img.qr {
+  width: 88px;
+  height: auto;
+  border-radius: 8px;
+  flex: 0 0 auto;
+  cursor: zoom-in;
+  box-shadow: var(--shadow-sm);
+}
+.buy-steps { flex: 1; min-width: 0; }
+.buy-info b {
+  color: var(--blue-600);
+}
+
+/* --- 邀请好友 --- */
+.invite-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: linear-gradient(120deg, var(--blue-050), var(--card-soft));
+  border: 1px solid var(--line);
+}
+.invite-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.invite-quota {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.invite-text {
+  font-size: 12px;
+  color: var(--ink-2);
+  line-height: 1.9;
+  margin-top: 6px;
+}
+.invite-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.invite-actions .btn {
+  height: 32px;
+  padding: 0 14px;
+  font-size: 12.5px;
+}
+.invite-out {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+.invite-tip {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin: 6px 0 8px;
+  line-height: 1.7;
+}
+.receipt-title {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+pre.receipt {
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  font-size: 11.5px;
+  line-height: 1.8;
+  color: var(--ink-2);
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 150px;
+  overflow-y: auto;
+  user-select: text;
+  font-family: inherit;
+}
+
+/* 价格表 */
+.price-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+.price-list {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.price-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px dashed var(--line);
+  list-style: none;
+}
+.price-list li:last-child { border-bottom: none; }
+.price-list li.lifetime {
+  margin-top: 4px;
+  padding: 7px 8px;
+  border-radius: 8px;
+  background: rgba(240, 183, 58, 0.12);
+  border-bottom: none;
+}
+.price-list li.lifetime b { color: #d9820f; }
+.price-list li.lifetime em { color: #b8802c; }
+.price-list span { font-size: 12.5px; color: var(--ink-2); }
+.price-list b { font-size: 15px; color: #e08a1e; font-weight: 700; }
+.price-list em {
+  font-style: normal;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-left: auto;
+}
+.buy-steps {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.8;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.buy-steps b { color: var(--blue-600); }
+
+
+
+
+/* --- 我发出的邀请码 --- */
+.invite-sent {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+.invite-sent-title {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.inv-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 11.5px;
+}
+.inv-sn {
+  font-family: ui-monospace, Consolas, monospace;
+  color: var(--ink-2);
+  letter-spacing: 0.4px;
+}
+.inv-when {
+  color: var(--muted);
+  font-size: 11px;
+}
+.inv-tag {
+  margin-left: auto;
+  font-size: 10.5px;
+  padding: 1px 7px;
+  border-radius: 99px;
+  flex: 0 0 auto;
+}
+.inv-tag.used {
+  color: #2fb457;
+  background: rgba(47, 180, 87, 0.12);
+}
+.inv-tag.free {
+  color: var(--muted);
+  background: var(--card-soft);
+}
