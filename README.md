@@ -1586,3 +1586,11 @@ API Key   sk-...
 > 提醒：Key 明文存在本地 `library.json` 裏（這是本地應用的常規做法）。
 > 如果電腦多人共用，建議用完點「清除 Key」。
 
+
+---
+
+## 開源許可
+
+本專案自身的原始碼與文件以 **MIT License** 授權，全文見 [LICENSE](LICENSE)。
+
+第三方元件與素材（如 hls.js、Electron、Node.js、原 Android 應用的美術資源等）不適用本專案的 MIT 授權，各自保留原授權與權利，詳見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
