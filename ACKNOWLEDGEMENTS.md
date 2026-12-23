@@ -23,7 +23,7 @@
 | **@electron/fuses** | `2.1.3` | 建置時設定 Electron Fuses 安全選項 | [GitHub](https://github.com/electron/fuses) · [npm](https://www.npmjs.com/package/@electron/fuses) | MIT |
 | **esbuild** | `0.28.2` | 產生輕量版靜態產物與打包程式碼 | [GitHub](https://github.com/evanw/esbuild) · [官網](https://esbuild.github.io/) · [npm](https://www.npmjs.com/package/esbuild) | MIT |
 | **javascript-obfuscator** | `5.10.1` | 部分發行建置的 JavaScript 混淆工具 | [GitHub](https://github.com/javascript-obfuscator/javascript-obfuscator) · [官網](https://obfuscator.io/) · [npm](https://www.npmjs.com/package/javascript-obfuscator) | BSD-2-Clause |
-| **postject** | `1.0.0-alpha.6` | 將 SEA blob 注入 Node.js 單檔執行檔 | [GitHub](https://github.com/electron/postject) · [npm](https://www.npmjs.com/package/postject) | MIT |
+| **postject** | `1.0.0-alpha.6` | 將 SEA blob 注入 Node.js 單檔執行檔 | [GitHub](https://github.com/nodejs/postject) · [npm](https://www.npmjs.com/package/postject) | MIT |
 
 上述套件又引入 `glob`、`minimatch`、`acorn`、`terser`、`eslint` 等 155 個傳遞依賴。雖然多數只參與開發或建置，但它們同樣是不可或缺的螺絲釘；謝謝每一位 npm 套件作者、維護者、測試者與贊助者。
 

@@ -15,7 +15,7 @@
 | **@electron/fuses** | `2.1.3`（開發） | MIT | [electron/fuses](https://github.com/electron/fuses) |
 | **esbuild** | `0.28.2`（開發） | MIT | [evanw/esbuild](https://github.com/evanw/esbuild) |
 | **javascript-obfuscator** | `5.10.1`（開發） | BSD-2-Clause | [javascript-obfuscator](https://github.com/javascript-obfuscator/javascript-obfuscator) |
-| **postject** | `1.0.0-alpha.6`（開發） | MIT | [electron/postject](https://github.com/electron/postject) |
+| **postject** | `1.0.0-alpha.6`（開發） | MIT | [nodejs/postject](https://github.com/nodejs/postject) |
 | 其餘 npm 套件 | 見 `app/package-lock.json` | 各自授權 | 完整逐項連結清單見 [docs/THIRD_PARTY_COMPONENTS.md](docs/THIRD_PARTY_COMPONENTS.md) |
 
 ## 美術資源、原始應用與音源腳本
