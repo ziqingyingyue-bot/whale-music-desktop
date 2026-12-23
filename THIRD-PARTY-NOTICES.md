@@ -1,6 +1,6 @@
 # 第三方元件與素材聲明
 
-本專案自身的原始碼與文件以 **MIT License** 授權（見 [LICENSE](LICENSE)）。
+本專案自身的原始碼與文件以 **PolyForm Noncommercial License 1.0.0（禁止商用）** 授權，僅限非商業用途（見 [LICENSE](LICENSE)）。
 下列第三方元件、素材與其衍生內容不屬於本專案的 MIT 授權範圍，各自保留原授權與權利。
 
 ## 執行環境與函式庫

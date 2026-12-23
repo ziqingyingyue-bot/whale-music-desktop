@@ -1589,8 +1589,8 @@ API Key   sk-...
 
 ---
 
-## 開源許可
+## 授權條款（禁止商用）
 
-本專案自身的原始碼與文件以 **MIT License** 授權，全文見 [LICENSE](LICENSE)。
+本專案自身的原始碼與文件以 **PolyForm Noncommercial License 1.0.0** 授權，**僅限非商業用途、禁止商用**；如需商業授權，請另行取得書面許可。全文見 [LICENSE](LICENSE)。
 
-第三方元件與素材（如 hls.js、Electron、Node.js、原 Android 應用的美術資源等）不適用本專案的 MIT 授權，各自保留原授權與權利，詳見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+第三方元件與素材（如 hls.js、Electron、Node.js、原 Android 應用的美術資源等）不適用本專案的授權，各自保留原授權與權利，詳見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
