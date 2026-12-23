@@ -1594,3 +1594,5 @@ API Key   sk-...
 本專案自身的原始碼與文件以 **PolyForm Noncommercial License 1.0.0** 授權，**僅限非商業用途、禁止商用**；如需商業授權，請另行取得書面許可。全文見 [LICENSE](LICENSE)。
 
 第三方元件與素材（如 hls.js、Electron、Node.js、原 Android 應用的美術資源等）不適用本專案的授權，各自保留原授權與權利，詳見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+完整的第三方致謝、作者、版本、用途與來源連結見 **[ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md)**；全部 npm 依賴的逐項版本、聲明授權與連結見 **[docs/THIRD_PARTY_COMPONENTS.md](docs/THIRD_PARTY_COMPONENTS.md)**。誠摯感謝 Electron、Node.js、hls.js、所有 npm 套件作者、原 Android 應用作者、洛雪音樂生態與各音樂平台。

@@ -5,7 +5,7 @@
   "description": "鲸鱼音乐 · 桌面版（由 Android 版 com.whale.music 1.5 移植）",
   "main": "main.js",
   "author": "鲸鱼音乐",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "scripts": {
     "start": "electron .",
     "web": "node server.js"
